@@ -480,3 +480,6 @@ $RECYCLE.BIN/
 
 # Vim temporary swap files
 *.swp
+
+# input files because we're not meant to share them, sorryyy
+input.txt
